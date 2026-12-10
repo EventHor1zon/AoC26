@@ -5,6 +5,27 @@ First attempt:
 given there are only a handful of offsets, I made an offset 
 table. This feels a little like pre-gaming but I'm okay with it.
 
-rich@exMachina:~/Code/AoC26/ch2$ ./ch2solver input.txt 
+user@exMachina:~/Code/AoC26/ch2$ ./ch2solver2 input.txt 
 Total steps: 3228
-Time taken: 0.00003781s
+Time taken: 0.00001354s (2nd run after caching)
+
+Second attempt:
+
+Use some memory and stop being so embedded-focused! Ditch the 
+switch statement for a table which maps ascii value offsets 
+to the rgb step size. Read the entire file into a buffer instead 
+of byte by byte.
+
+user@exMachina:~/Code/AoC26/ch2$ ./ch2solver2 input.txt 
+Total steps: 3228
+Time taken: 0.00000757s (2nd run after caching)
+
+Third attempt: 
+
+Abandon checking valid, we know the last char is 
+a newline so read until N-1. Use fcntl for lower level 
+file access. 
+
+user@exMachina:~/Code/AoC26/ch2$ ./ch2solver3 input.txt 
+Total steps: 3228
+Time taken: 0.00000304s
