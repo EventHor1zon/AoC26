@@ -2,8 +2,8 @@ Challenge 2: Sounds like it could be ring time? Challenging myself to execute th
 
 First attempt:
 
-given there are only a handful of offsets, I made an offset 
-table. This feels a little like pre-gaming but I'm okay with it.
+Only a handful of offsets so I made an offset table because pointer access 
+faster than modulus. This feels a little like pre-gaming but I'm okay with it.
 
 user@exMachina:~/Code/AoC26/ch2$ ./ch2solver2 input.txt 
 Total steps: 3228
